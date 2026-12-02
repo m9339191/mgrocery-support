@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "region": { "key": "ga" },
+  "cards": [
+    {
+      "chainName": "메가마트",
+      "stores": "둘루스",
+      "source": "https://megamart-usa.com/store-info-sale/",
+      "weeks": [
+        {
+          "start": "2026-11-27",
+          "end": "2026-12-03",
+          "source": "https://megamart-usa.com/wp-content/uploads/2026/07/1127-1203_2026.jpg",
+          "items": [
+            { "name": "대파", "en": "Green onion bunch", "price": "$1.99 each" },
+            { "name": "배추", "en": "Napa cabbage", "price": "$0.59/lb" },
+            { "name": "한국 무", "en": "Korean radish", "price": "$0.79/lb" },
+            { "name": "단호박", "en": "Kabocha squash", "price": "$0.89/lb" },
+            { "name": "한국 고구마", "en": "Korean sweet potato", "price": "$1.79/lb" },
+            { "name": "양배추", "en": "Korean cabbage", "price": "$0.79/lb" },
+            { "name": "새송이버섯 300g", "en": "King oyster mushrooms 300g", "price": "$2.99/pack" },
+            { "name": "깐마늘 3lb", "en": "Peeled garlic 3lb", "price": "$9.99/bag" }
+          ]
+        }
+      ]
+    },
+    {
+      "chainName": "남대문마켓",
+      "stores": "둘루스",
+      "source": "https://ndmmarket.com/PDFs/duluth.pdf",
+      "weeks": [
+        {
+          "start": "2026-11-27",
+          "end": "2026-12-03",
+          "items": [
+            { "name": "굴살 8oz", "en": "Oyster meat 8oz", "price": "$4.99/pack" },
+            { "name": "머리 제거 흰새우 16/20", "en": "Headless white shrimp 16/20", "price": "$5.99/lb" },
+            { "name": "머리 있는 흰새우 40/50", "en": "Head-on white shrimp 40/50", "price": "$3.99/lb" },
+            { "name": "주꾸미 16/20", "en": "Baby octopus 16/20", "price": "$5.99/lb" },
+            { "name": "해물 모둠 12oz", "en": "Mixed seafood 12oz", "price": "$3.99/pack" },
+            { "name": "자숙 바지락 1lb", "en": "Cooked whole clams 1lb", "price": "$3.99/pack" },
+            { "name": "소 목뼈", "en": "Beef neck bones", "price": "$3.99/lb" },
+            { "name": "돼지고기 포크찹 가족팩", "en": "Pork chops family pack", "price": "$2.49/lb" },
+            { "name": "뼈 있는 닭다리살 가족팩", "en": "Bone-in chicken thighs family pack", "price": "$1.29/lb" }
+          ]
+        }
+      ]
+    }
+  ]
+}
