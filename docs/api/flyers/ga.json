@@ -1,6 +1,8 @@
 {
   "schema": 1,
-  "region": { "key": "ga" },
+  "region": {
+    "key": "ga"
+  },
   "cards": [
     {
       "chainName": "메가마트",
@@ -42,6 +44,71 @@
             { "name": "소 목뼈", "en": "Beef neck bones", "price": "$3.99/lb" },
             { "name": "돼지고기 포크찹 가족팩", "en": "Pork chops family pack", "price": "$2.49/lb" },
             { "name": "뼈 있는 닭다리살 가족팩", "en": "Bone-in chicken thighs family pack", "price": "$1.29/lb" }
+          ]
+        }
+      ]
+    },
+    {
+      "chainName": "아씨플라자",
+      "stores": "스와니",
+      "source": "https://assimarket.com/weeklydeals_ga55",
+      "weeks": [
+        {
+          "start": "2026-11-27",
+          "end": "2026-12-03",
+          "items": [
+            { "name": "단감", "en": "Fuyu persimmon", "price": "$1.59/lb" },
+            { "name": "연시감", "en": "Hachiya persimmon", "price": "$1.79/lb" },
+            { "name": "생밤", "en": "Fresh chestnuts", "price": "$2.49/lb" },
+            { "name": "총각무", "en": "Young radish bunch", "price": "$0.79 each" },
+            { "name": "무청", "en": "Radish leaf bunch", "price": "$2.29 each" },
+            { "name": "풋배추", "en": "Young napa cabbage bunch", "price": "$0.69 each" },
+            { "name": "쑥갓", "en": "Crown daisy bunch", "price": "$0.99 each" },
+            { "name": "청경채", "en": "Shanghai bok choy", "price": "$1.69/lb" }
+          ],
+          "source": "https://assimarket.com/weeklydeals/ga55/weekly_ga55_eng.png"
+        }
+      ]
+    },
+    {
+      "chainName": "H마트",
+      "stores": "조지아 매장",
+      "source": "https://www.hmart.com/weekly-ads/georgia",
+      "weeks": [
+        {
+          "start": "2026-11-27",
+          "end": "2026-12-03",
+          "items": [
+            { "name": "순녀원 두부 16oz", "en": "Soonyeowon tofu 16oz", "price": "$1.49/pack" },
+            { "name": "바비큐용 돼지고기 삼겹살", "en": "Fresh single-rib pork belly for barbecue", "price": "$5.99/lb" },
+            { "name": "생강", "en": "Ginger", "price": "$1.29/lb" },
+            { "name": "하스 아보카도", "en": "Hass avocado", "price": "$1.29 each" },
+            { "name": "상하이 청경채", "en": "Shanghai choy tip", "price": "$1.49/lb" },
+            { "name": "소고기 꾸리살", "en": "Beef chuck tender chunk", "price": "$7.99/lb" },
+            { "name": "연어 스테이크", "en": "Fresh salmon steak", "price": "$8.99/lb" },
+            { "name": "홍합 2lb", "en": "Live mussels 2 lb", "price": "$5.99/bag" }
+          ],
+          "source": "https://hmartus.vtexassets.com/assets/vtex.file-manager-graphql/images/f2502966-96c8-4ad8-b3d9-00b90e508bf2___307fda63eaf626af2de95566177ead4f.jpg"
+        }
+      ]
+    },
+    {
+      "chainName": "시온마켓",
+      "stores": "둘루스",
+      "source": "https://zionmarket.com/?region=Georgia",
+      "weeks": [
+        {
+          "start": "2026-11-27",
+          "end": "2026-12-03",
+          "items": [
+            { "name": "풀무원 두부 16oz", "en": "Pulmuone tofu 16oz", "price": "$1.99 each" },
+            { "name": "한국 고구마", "en": "Korean sweet potato", "price": "$1.49/lb" },
+            { "name": "단호박", "en": "Kabocha squash", "price": "$1.29/lb" },
+            { "name": "단감", "en": "Fuyu persimmon", "price": "$1.79/lb" },
+            { "name": "연시감", "en": "Hachiya persimmon", "price": "$1.79/lb" },
+            { "name": "미국 시금치", "en": "American spinach", "price": "$1.29 each" },
+            { "name": "팽이버섯 150g", "en": "Enoki mushrooms 150g", "price": "$1.49 each" },
+            { "name": "레드 키위 1lb", "en": "Red kiwis 1 lb", "price": "$1.99/pack" }
           ]
         }
       ]
